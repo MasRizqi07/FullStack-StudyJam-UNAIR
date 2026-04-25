@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Ecommerce Project</title>
+
+    <!-- This code is needed for responsive design to work.
+      (Responsive design = make the website look good on
+      smaller screen sizes like a phone or a tablet). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Load a font called Roboto from Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Here are the CSS files for this page. -->
+    <link rel="stylesheet" href="styles/shared/general.css">
+    <link rel="stylesheet" href="styles/shared/header.css">
+    <link rel="stylesheet" href="styles/pages/index.css">
+
+    <style>
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="left-section">
+        <a href="index.html" class="header-link" aria-label="Go to homepage">
+          <img class="logo"
+            src="images/logo-white.png" alt="E-commerce store logo" />
+          <img class="mobile-logo"
+            src="images/mobile-logo-white.png" alt="E-commerce store logo mobile version" />
+        </a>
+      </div>
+
+      <div class="middle-section">
+        <label for="search-input" class="sr-only">Search products</label>
+        <input id="search-input" class="search-bar" type="text" placeholder="Search products" />
+
+        <button class="search-button" aria-label="Search">
+          <img class="search-icon" src="images/icons/search-icon.png" alt="" aria-hidden="true" />
+        </button>
+      </div>
+
+      <div class="right-section">
+        <a class="orders-link header-link" href="orders.html" aria-label="View your orders">
+          <span class="orders-text">Orders</span>
+        </a>
+
+        <a class="cart-link header-link" href="checkout.html" aria-label="View shopping cart">
+          <img class="cart-icon" src="images/icons/cart-icon.png" alt="" aria-hidden="true" />
+          <div class="cart-quantity" aria-label="3 items in cart">3</div>
+          <div class="cart-text">Cart</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="home-page">
+      <div class="products-grid">
+        <div class="product-container">
+          <div class="product-image-container">
+            <img class="product-image"
+              src="images/products/athletic-cotton-socks-6-pairs.jpg"
+              alt="Black and Gray Athletic Cotton Socks - 6 Pairs" />
+          </div>
+
+          <div class="product-name limit-text-to-2-lines">
+            Black and Gray Athletic Cotton Socks - 6 Pairs
+          </div>
+
+          <div class="product-rating-container">
+            <img class="product-rating-stars"
+              src="images/ratings/rating-45.png"
+              alt="4.5 star rating" />
+            <div class="product-rating-count link-primary">
+              87
+            </div>
+          </div>
+
+          <div class="product-price">
+            $10.90
+          </div>
+
+          <div class="product-quantity-container">
+            <label for="quantity-socks" class="sr-only">Quantity for Black and Gray Athletic Cotton Socks</label>
+            <select id="quantity-socks">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+            </select>
+          </div>
+
+          <div class="product-spacer"></div>
+
+          <div class="added-to-cart" aria-live="polite">
+            <img src="images/icons/checkmark.png" alt="" aria-hidden="true" />
+            Added
+          </div>
+
+          <button class="add-to-cart-button button-primary" aria-label="Add Black and Gray Athletic Cotton Socks to cart">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-container">
+          <div class="product-image-container">
+            <img class="product-image"
+              src="images/products/intermediate-composite-basketball.jpg"
+              alt="Intermediate Size Basketball" />
+          </div>
+
+          <div class="product-name limit-text-to-2-lines">
+            Intermediate Size Basketball
+          </div>
+
+          <div class="product-rating-container">
+            <img class="product-rating-stars"
+              src="images/ratings/rating-40.png"
+              alt="4.0 star rating" />
+            <div class="product-rating-count link-primary">
+              127
+            </div>
+          </div>
+
+          <div class="product-price">
+            $20.95
+          </div>
+
+          <div class="product-quantity-container">
+            <label for="quantity-basketball" class="sr-only">Quantity for Intermediate Size Basketball</label>
+            <select id="quantity-basketball">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+            </select>
+          </div>
+
+          <div class="product-spacer"></div>
+
+          <div class="added-to-cart" aria-live="polite">
+            <img src="images/icons/checkmark.png" alt="" aria-hidden="true" />
+            Added
+          </div>
+
+          <button class="add-to-cart-button button-primary" aria-label="Add Intermediate Size Basketball to cart">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-container">
+          <div class="product-image-container">
+            <img class="product-image"
+              src="images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg"
+              alt="Adults Plain Cotton T-Shirt - 2 Pack in Teal" />
+          </div>
+
+          <div class="product-name limit-text-to-2-lines">
+            Adults Plain Cotton T-Shirt - 2 Pack
+          </div>
+
+          <div class="product-rating-container">
+            <img class="product-rating-stars"
+              src="images/ratings/rating-45.png"
+              alt="4.5 star rating" />
+            <div class="product-rating-count link-primary">
+              56
+            </div>
+          </div>
+
+          <div class="product-price">
+            $7.99
+          </div>
+
+          <div class="product-quantity-container">
+            <label for="quantity-tshirt" class="sr-only">Quantity for Adults Plain Cotton T-Shirt - 2 Pack</label>
+            <select id="quantity-tshirt">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+            </select>
+          </div>
+
+          <div class="product-spacer"></div>
+
+          <div class="added-to-cart" aria-live="polite">
+            <img src="images/icons/checkmark.png" alt="" aria-hidden="true" />
+            Added
+          </div>
+
+          <button class="add-to-cart-button button-primary" aria-label="Add Adults Plain Cotton T-Shirt - 2 Pack to cart">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
